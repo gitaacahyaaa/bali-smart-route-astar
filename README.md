@@ -44,7 +44,7 @@ Menggabungkan biaya perjalanan yang sudah ditempuh dengan estimasi biaya menuju 
 ## Tampilan Aplikasi
 
 ### Peta Rute
-![Tampilan Peta](<img width="1399" height="805" alt="image" src="https://github.com/user-attachments/assets/20d0457f-d5a7-4d78-b413-08c48a9e5bcc" />)
+![Tampilan Peta] <img width="1399" height="805" alt="image" src="https://github.com/user-attachments/assets/20d0457f-d5a7-4d78-b413-08c48a9e5bcc" />
 
 ### Perbandingan Algoritma
 ![Perbandingan Algoritma](<img width="1470" height="774" alt="image" src="https://github.com/user-attachments/assets/f36c310b-d47d-486a-b404-88be076d1a14" />)
