@@ -1,0 +1,24 @@
+{
+  "catatan": "Jarak tempuh jalan darat dari sumber publik, dipakai SEBAGAI PEMBANDING (bukan dari model). Toleransi uji: galat tiap pasangan <= 15%, rata-rata <= 7%.",
+  "referensi": [
+    {"asal": "Denpasar", "tujuan": "Ubud", "km": 23.1, "sumber": "Rome2Rio (jarak mengemudi)"},
+    {"asal": "Denpasar", "tujuan": "Gilimanuk", "km": 125, "sumber": "Rome2Rio (jarak mengemudi)"},
+    {"asal": "Ubud", "tujuan": "Gilimanuk", "km": 127.1, "sumber": "Rome2Rio (jarak mengemudi)"},
+    {"asal": "Ubud", "tujuan": "Kintamani", "km": 32.8, "sumber": "Rome2Rio (jarak mengemudi)"},
+    {"asal": "Kuta", "tujuan": "Kintamani", "km": 61.9, "sumber": "Rome2Rio (jarak mengemudi)"},
+    {"asal": "Seminyak", "tujuan": "Kintamani", "km": 60.5, "sumber": "Rome2Rio (jarak mengemudi)"},
+    {"asal": "Kuta", "tujuan": "Ubud", "km": 35, "sumber": "Trip.com (perkiraan, sekitar 35 km)"},
+    {"asal": "Bandara Ngurah Rai", "tujuan": "Ubud", "km": 40, "sumber": "Trip.com (perkiraan, sekitar 40 km)"},
+    {"asal": "Sanur", "tujuan": "Ubud", "km": 25, "sumber": "Trip.com (perkiraan, sekitar 25 km)"},
+    {"asal": "Bandara Ngurah Rai", "tujuan": "Padang Bai", "km": 56, "sumber": "Villa-Bali.com (jarak dari bandara)"},
+    {"asal": "Bandara Ngurah Rai", "tujuan": "Candidasa", "km": 64, "sumber": "Villa-Bali.com (jarak dari bandara)"},
+    {"asal": "Denpasar", "tujuan": "Padang Bai", "km": 54, "sumber": "Wikivoyage Padang Bai (54 km dari Denpasar)"},
+    {"asal": "Padang Bai", "tujuan": "Amlapura", "km": 25, "sumber": "Wikivoyage Padang Bai (25 km)"},
+    {"asal": "Singaraja", "tujuan": "Gilimanuk", "km": 88, "sumber": "Pergub Bali 22/2008 (jarak trayek bus)"},
+    {"asal": "Denpasar", "tujuan": "Singaraja", "km": 82, "sumber": "Pergub Bali 22/2008 (Ubung-Pancasari-Singaraja 80 km, +/- Denpasar)"}
+  ],
+  "dikecualikan": [
+    "Lovina-Ubud 70 km, Uluwatu-Ubud 51 km, Candikuning-Padang Bai 75 km, Kuta-Amed 84 km, Ubud-Tulamben 72 km (Rome2Rio): titik geokode ambigu / tidak konsisten dengan jarak garis lurus.",
+    "Singaraja-Amlapura 92 km, Batubulan-Kintamani-Singaraja 144 km (Pergub 22/2008): angka tarif trayek, tidak konsisten dengan jarak jalan nyata."
+  ]
+}

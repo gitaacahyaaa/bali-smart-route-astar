@@ -1,0 +1,4 @@
+# Inti algoritma (rute_cerdas/) hanya memakai pustaka standar Python.
+# Paket di bawah ini hanya dibutuhkan untuk antarmuka web (app.py).
+streamlit>=1.50
+plotly>=5.24
