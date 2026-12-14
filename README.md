@@ -44,14 +44,14 @@ Menggabungkan biaya perjalanan yang sudah ditempuh dengan estimasi biaya menuju 
 ## Tampilan Aplikasi
 
 ### Peta Rute
-![Tampilan Peta] <img width="1399" height="805" alt="image" src="https://github.com/user-attachments/assets/20d0457f-d5a7-4d78-b413-08c48a9e5bcc" />
+<img src="https://github.com/user-attachments/assets/20d0457f-d5a7-4d78-b413-08c48a9e5bcc" width="500" alt="Tampilan Peta">
 
 ### Perbandingan Algoritma
-![Perbandingan Algoritma](<img width="1470" height="774" alt="image" src="https://github.com/user-attachments/assets/f36c310b-d47d-486a-b404-88be076d1a14" />)
+<img src="https://github.com/user-attachments/assets/f36c310b-d47d-486a-b404-88be076d1a14" width="500" alt="Perbandingan Algoritma">
 
 ### Akurasi Data
-![Akurasi Data](<img width="1415" height="787" alt="image" src="https://github.com/user-attachments/assets/48e22651-e1cc-4f6b-8947-87cb55088137" />
-)
+<img src="https://github.com/user-attachments/assets/48e22651-e1cc-4f6b-8947-87cb55088137" width="500" alt="Akurasi Data">
+
 
 ## Cara Menjalankan Secara Lokal
 
