@@ -41,18 +41,6 @@ Mencari jalur dengan total biaya terkecil berdasarkan jarak atau waktu. Algoritm
 ### 3. A* (A-Star)
 Menggabungkan biaya perjalanan yang sudah ditempuh dengan estimasi biaya menuju tujuan menggunakan heuristik jarak garis lurus. Pencarian menjadi lebih terarah dan tetap optimal dengan heuristik yang sesuai.
 
-## Tampilan Aplikasi
-
-### Peta Rute
-<img src="https://github.com/user-attachments/assets/20d0457f-d5a7-4d78-b413-08c48a9e5bcc" width="500" alt="Tampilan Peta">
-
-### Perbandingan Algoritma
-<img src="https://github.com/user-attachments/assets/f36c310b-d47d-486a-b404-88be076d1a14" width="500" alt="Perbandingan Algoritma">
-
-### Akurasi Data
-<img src="https://github.com/user-attachments/assets/48e22651-e1cc-4f6b-8947-87cb55088137" width="500" alt="Akurasi Data">
-
-
 ## Cara Menjalankan Secara Lokal
 
 Pastikan Python versi 3.9 atau lebih baru sudah terpasang.
