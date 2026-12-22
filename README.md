@@ -1,161 +1,128 @@
+<div align="center">
+
 # Pencari Rute Cerdas Bali
 
-**Pencari Rute Cerdas Bali** adalah aplikasi berbasis web untuk mencari dan membandingkan rute perjalanan di Pulau Bali menggunakan tiga algoritma pencarian, yaitu Breadth-First Search (BFS), Dijkstra, dan A* (A-Star).
+Cari dan bandingkan rute perjalanan di Pulau Bali dengan **BFS**, **Dijkstra**, dan **A\***.
 
-Aplikasi ini dikembangkan menggunakan Python dan Streamlit sebagai media pembelajaran penerapan algoritma pencarian dalam bidang Artificial Intelligence.
+[![Live Demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://bali-smart-route-astar.streamlit.app/)
+![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-## Live Demo
+[Live Demo](https://bali-smart-route-astar.streamlit.app/) · [Fitur](#fitur) · [Algoritma](#algoritma) · [Menjalankan Lokal](#menjalankan-secara-lokal)
 
-**[Buka Pencari Rute Cerdas Bali](https://bali-smart-route-astar.streamlit.app/)**
+</div>
 
-Aplikasi dapat diakses langsung melalui browser tanpa perlu melakukan instalasi.
+---
 
-## Fitur Utama
+## Tentang Proyek
 
-- **Pencarian Rute:** Menentukan rute perjalanan berdasarkan tempat asal dan tujuan.
-- **Perbandingan Algoritma:** Membandingkan BFS, Dijkstra, dan A* dalam menemukan rute.
-- **Optimasi Jarak:** Mencari rute berdasarkan jarak terpendek.
-- **Optimasi Waktu:** Memperkirakan rute berdasarkan waktu tempuh tercepat.
-- **Visualisasi Peta:** Menampilkan jalur perjalanan melalui peta interaktif.
-- **Analisis Algoritma:** Menampilkan jarak, estimasi waktu, jumlah ruas, dan simpul yang diperiksa.
-- **Validasi Data:** Menyediakan informasi akurasi dan keterbatasan data rute.
+**Pencari Rute Cerdas Bali** adalah aplikasi web untuk menentukan dan membandingkan rute antar tempat di Bali menggunakan tiga algoritma pencarian. Dibangun dengan Python dan Streamlit sebagai media belajar penerapan algoritma pencarian dalam bidang Artificial Intelligence.
 
-## Teknologi yang Digunakan
+Aplikasi bisa dibuka langsung di browser tanpa instalasi: **[bali-smart-route-astar.streamlit.app](https://bali-smart-route-astar.streamlit.app/)**
 
-| Teknologi | Penggunaan |
+## Tampilan
+
+| Peta Rute | Perbandingan Algoritma | Akurasi Data |
+|---|---|---|
+| ![Peta](docs/tampilan-peta.png) | ![Perbandingan](docs/tampilan-perbandingan.png) | ![Akurasi](docs/tampilan-akurasi.png) |
+
+## Fitur
+
+- **Pencarian rute** berdasarkan tempat asal dan tujuan
+- **Perbandingan algoritma**: BFS, Dijkstra, dan A\* dalam satu tampilan
+- **Optimasi jarak**: rute dengan jarak terpendek
+- **Optimasi waktu**: rute dengan estimasi waktu tempuh tercepat
+- **Peta interaktif** yang menampilkan jalur perjalanan
+- **Analisis algoritma**: jarak, estimasi waktu, jumlah ruas, dan jumlah simpul yang diperiksa
+- **Validasi data**: informasi akurasi dan keterbatasan data rute
+
+## Algoritma
+
+| Algoritma | Cara Kerja | Yang Dioptimalkan |
+|---|---|---|
+| **BFS** | Menjelajah per tingkat kedalaman | Jumlah ruas paling sedikit (tidak memperhitungkan jarak atau waktu) |
+| **Dijkstra** | Memilih jalur dengan total biaya terkecil | Jarak atau waktu, menghasilkan rute optimal untuk bobot yang dipakai |
+| **A\*** | Biaya yang sudah ditempuh + estimasi biaya ke tujuan (heuristik jarak garis lurus) | Jarak atau waktu, lebih terarah dan tetap optimal dengan heuristik yang sesuai |
+
+## Teknologi
+
+| Teknologi | Fungsi |
 |---|---|
 | Python | Bahasa pemrograman utama |
-| Streamlit | Framework antarmuka web |
+| Streamlit | Antarmuka web |
 | Plotly | Visualisasi peta dan grafik |
 | Pandas | Pengolahan dan penyajian data |
 | OpenStreetMap | Sumber data peta dan jaringan jalan |
 
-## Algoritma yang Digunakan
+## Menjalankan Secara Lokal
 
-### 1. Breadth-First Search (BFS)
-Melakukan pencarian secara bertahap berdasarkan tingkat kedalaman. BFS mencari jalur dengan jumlah ruas paling sedikit, tetapi tidak mempertimbangkan jarak maupun waktu tempuh.
-
-### 2. Dijkstra
-Mencari jalur dengan total biaya terkecil berdasarkan jarak atau waktu. Algoritma ini menghasilkan rute optimal dengan bobot yang digunakan.
-
-### 3. A* (A-Star)
-Menggabungkan biaya perjalanan yang sudah ditempuh dengan estimasi biaya menuju tujuan menggunakan heuristik jarak garis lurus. Pencarian menjadi lebih terarah dan tetap optimal dengan heuristik yang sesuai.
-
-## Cara Menjalankan Secara Lokal
-
-Pastikan Python versi 3.9 atau lebih baru sudah terpasang.
-
-**1. Clone repository**
+Prasyarat: Python 3.9 atau lebih baru.
 
 ```bash
+# 1. Clone repository
 git clone https://github.com/gitaacahyaaa/bali-smart-route-astar.git
-```
-
-**2. Masuk ke folder proyek**
-
-```bash
 cd bali-smart-route-astar
-```
 
-**3. Buat virtual environment**
-
-```bash
+# 2. Buat dan aktifkan virtual environment
 python -m venv .venv
-```
+source .venv/bin/activate        # macOS / Linux
+.venv\Scripts\activate           # Windows
 
-**4. Aktifkan virtual environment**
-
-MacOS / Linux:
-
-```bash
-source .venv/bin/activate
-```
-
-Windows:
-
-```bash
-.venv\Scripts\activate
-```
-
-**5. Install dependencies**
-
-```bash
+# 3. Install dependencies
 pip install -r requirements.txt
-```
 
-**6. Jalankan aplikasi**
-
-```bash
+# 4. Jalankan aplikasi
 streamlit run app.py
 ```
 
-Aplikasi akan berjalan pada:
-
-```text
-http://localhost:8501
-```
+Aplikasi berjalan di `http://localhost:8501`.
 
 ## Struktur Proyek
 
 ```text
 bali-smart-route-astar/
-│
-├── app.py
+├── app.py                  # Aplikasi Streamlit
 ├── main.py
 ├── requirements.txt
-├── README.md
-├── LICENSE
-│
 ├── data/
-│   ├── bali.json
+│   ├── bali.json           # Data tempat dan ruas jalan (terkurasi)
 │   └── referensi_jarak.json
-│
-├── docs/
-│   ├── tampilan-peta.png
-│   ├── tampilan-perbandingan.png
-│   └── tampilan-akurasi.png
-│
+├── docs/                   # Screenshot
 ├── rute_cerdas/
-│   ├── algoritma.py
+│   ├── algoritma.py        # BFS, Dijkstra, A*
 │   ├── graf.py
 │   ├── osm.py
 │   ├── validasi.py
 │   └── cli.py
-│
 ├── scripts/
-│   └── ambil_data_osm.py
-│
+│   └── ambil_data_osm.py   # Unduh data jalan dari OpenStreetMap
 └── tests/
 ```
 
-## Catatan Akurasi
-
-Aplikasi menggunakan jaringan tempat dan ruas jalan yang telah dikurasi sebagai sumber data bawaan.
-
-Estimasi jarak pada mode kurasi memiliki toleransi sekitar ±10%. Waktu perjalanan merupakan perkiraan berdasarkan kecepatan rata-rata, bukan data lalu lintas langsung.
-
-Jaringan jalan OpenStreetMap lengkap dapat digunakan setelah data jalan berhasil diunduh melalui skrip yang tersedia.
-
-Aplikasi ini ditujukan untuk pembelajaran dan demonstrasi algoritma pencarian rute, bukan sebagai pengganti aplikasi navigasi untuk perjalanan nyata.
-
 ## Pengujian
-
-Pengujian algoritma dan fungsi pendukung dapat dijalankan menggunakan:
 
 ```bash
 python -m unittest discover -s tests -v
 ```
 
+## Catatan Akurasi
+
+> Aplikasi ini untuk pembelajaran dan demonstrasi algoritma, **bukan pengganti aplikasi navigasi** untuk perjalanan nyata.
+
+- Data bawaan berupa jaringan tempat dan ruas jalan yang **dikurasi**.
+- Estimasi jarak pada mode kurasi memiliki toleransi sekitar **±10%**.
+- Waktu tempuh adalah perkiraan berdasarkan kecepatan rata-rata, **bukan data lalu lintas langsung**.
+- Jaringan jalan OpenStreetMap lengkap bisa dipakai setelah data diunduh dengan `scripts/ambil_data_osm.py`.
+
 ## Lisensi
 
-Proyek ini menggunakan lisensi MIT. Silakan lihat file [LICENSE](LICENSE) untuk informasi lebih lanjut.
-
-Data OpenStreetMap mengikuti ketentuan lisensi Open Database License (ODbL).
+Dirilis dengan lisensi [MIT](LICENSE). Data OpenStreetMap mengikuti [Open Database License (ODbL)](https://www.openstreetmap.org/copyright).
 
 ---
 
-**Developer:** Gita Cahya
+<div align="center">
 
-**Project:** Pencari Rute Cerdas Bali
+Dibuat oleh **Gita Cahya**
 
-**Live Demo:** https://bali-smart-route-astar.streamlit.app/
+</div>
