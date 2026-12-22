@@ -25,7 +25,7 @@ Aplikasi bisa dibuka langsung di browser tanpa instalasi: **[bali-smart-route-as
 
 | Peta Rute | Perbandingan Algoritma | Akurasi Data |
 |---|---|---|
-| ![Peta](docs/tampilan-peta.png) | ![Perbandingan](docs/tampilan-perbandingan.png) | ![Akurasi](docs/tampilan-akurasi.png) |
+
 
 ## Fitur
 
